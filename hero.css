@@ -1,0 +1,241 @@
+:root {
+    --accent-blue: #3273a0;
+    --neon-glow: rgba(50, 115, 160, 0.6);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at center, #102a43, #050b18);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.nav-top {
+    position: absolute;
+    top: 40px;
+    left: 10%;
+    display: flex;
+    gap: 20px;
+    z-index: 100;
+}
+
+.nav-item {
+    font-size: 12px;
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.05);
+    padding: 6px 18px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    letter-spacing: 1px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 85%;
+}
+
+.left {
+    width: 50%;
+}
+
+h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: revealText 0.8s cubic-bezier(0.2, 0.6, 0.2, 1) forwards;
+}
+
+p {
+    margin-bottom: 30px;
+    color: #b0b0b0;
+    font-size: 1.1rem;
+    max-width: 450px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: revealText 0.8s cubic-bezier(0.2, 0.6, 0.2, 1) forwards;
+    animation-delay: 0.4s;
+}
+
+.btn {
+    padding: 12px 35px;
+    background: #162d45;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    opacity: 0;
+    animation: revealText 0.8s cubic-bezier(0.2, 0.6, 0.2, 1) forwards;
+    animation-delay: 0.8s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(22, 45, 69, 0.8);
+}
+
+/* animasi teks */
+@keyframes revealText {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* orbit */
+.orbit-container {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.center-circle {
+    position: absolute;
+    z-index: 10;
+    width: 140px;
+    height: 140px;
+    background: #1a4a7a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    box-shadow: 0 0 40px var(--neon-glow),
+                inset 0 0 20px rgba(255,255,255,0.1);
+    border: 2px solid rgba(255,255,255,0.2);
+    animation: pulse 3s infinite ease-in-out;
+}
+
+.orbit-outer {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px solid rgba(50, 115, 160, 0.7);
+    border-radius: 50%;
+    box-shadow: 0 0 25px rgba(50, 115, 160, 0.3);
+    animation: spin 20s linear infinite;
+}
+
+.orbit-inner {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border: 2px solid rgba(50, 115, 160, 0.7);
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(0, 115, 160, 0.3);
+    animation: spin-reverse 15s linear infinite;
+}
+
+/* icon */
+.icon {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #fff;
+    border: 2px solid var(--accent-blue);
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* posisi */
+.i1 {
+    top: -27px;
+    left: calc(50% - 27px);
+}
+
+.i2 {
+    bottom: -27px;
+    left: calc(50% - 27px);
+}
+
+.i3 {
+    left: -27px;
+    top: calc(50% - 27px);
+}
+
+.i4 {
+    right: -27px;
+    top: calc(50% - 27px);
+}
+
+/* memutar */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes spin-reverse {
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+.icon-fix {
+    animation: counter-spin 20s linear infinite;
+}
+
+@keyframes counter-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 30px var(--neon-glow);
+        transform: scale(1);
+    }
+
+    50% {
+        box-shadow: 0 0 60px var(--neon-glow);
+        transform: scale(1.03);
+    }
+}

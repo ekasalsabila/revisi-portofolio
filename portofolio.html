@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novelia Portfolio</title> 
+    <link rel="stylesheet" href="utama.css"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Paprika&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+<body>
+   <!--Navbar-->
+   <header>
+        <nav>
+            <div class="logo">
+                <span>NV</span> NOVELIA
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#portfolio">Portofolio</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!--Hero section-->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="font-bold tracking-tight">Student Web <span>Development</span></h1>
+            <p>
+                I create modern and visually engaging websites while continuously 
+                learning and improving my skills in UI/UX Design, Photo & Video 
+                Editing, and Graphic Design.
+            </p>
+            
+            <div class="btn-container">
+                <a href="#contact" class="btn btn-primary">
+                    Contact Me 
+                    <span style="background:white; color:black; border-radius:50%; width:20px; height:20px; display:flex; align-items:center; justify-content:center; font-size:12px;">→</span>
+                </a>
+                <a href="#portfolio" class="btn btn-secondary">View Portofolio</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://github.com/ekasalsabila" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.tiktok.com/@ekasalsaa_" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.instagram.com/noveliaaav" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="image-container">
+            <div class="image-card" data-tilt>
+                <img src="profil.jpeg" alt="Profile Picture">
+            </div>
+        </div>
+    </section>
+<!--About-->
+<section class="about-section" id="about">
+        <h2 class="about-title">About Me</h2>
+        
+        <div class="about-container">
+            <!-- Kartu Profil Kiri -->
+            <div class="left-about">
+                <div class="about-card">
+                <img src="profil.jpeg" alt="Eka Salsabila Novelia" class="profile-img-circle">
+                <h3>Eka Salsabila Novelia</h3>
+                <p class="role">Software Engineering Student</p>
+                
+                <div class="info-list">
+                    <p>School: <span>SMK Negeri Tengaran</span></p>
+                    <p>Email: <span>ekap250@satamail.my.id</span></p>
+                    <p>GitHub: <span>github.com/ekasalsabila</span></p>
+                </div>
+                
+                <p class="quote">Growing as a developer with every project I create.</p>
+            </div>
+            <button id="btn-view-experience" class="btn-3d-push">
+    View My Experience
+    <span><i class="fas fa-arrow-right"></i></span>
+</button>
+</div>
+
+<div class="about-text">
+    <h2>Hello, I'm</h2>
+    <h1>Eka Salsabila<br>Novelia</h1>
+    <p class="description">
+         I'm a student web developer who is
+         passionate about building clean and modern websites. 
+         I enjoy learning new things and turning ideas into real projects. Right now, I am
+         focusing on improving my skills in web development and design, and I love exploring 
+         new styles to make my work more engaging and visually appealing.
+        </p>
+        <div class="stats-container">
+            <div>
+                <h2>5+</h2>
+                <p>Project Finished</p>
+            </div>
+            <div>
+                <h2>1+</h2>
+                <p>My Experience</p>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+   <!--Portofolio teks-->
+    <section class="py-20 px-[10%]" id="portfolio">
+    <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold border-b-4 border-white inline-block pb-2 mb-6">My Portofolio</h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">This is my portfolio, where I showcase my journey as a student web developer. I focus on building clean and modern websites.</p>
+    </div>
+
+<!--Button project dan skill-->
+    <div class="flex justify-center gap-4 mb-12">
+        <button class="tab-btn active" onclick="openTab('projects', this)">Project</button>
+        <button class="tab-btn" onclick="openTab('skills', this)">Skills</button>
+    </div>
+
+   <!-- Bagian Projects -->
+   <div id="projects">
+
+    <!-- Bagian 1-3 Project -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+
+        <!-- Project 1 -->
+        <div class="portfolio-card">
+            <img src="Screenshot (13).png" 
+            alt="Collaboration Project" 
+            class="rounded-xl mb-4 w-full h-48 object-cover border border-gray-700">
+
+            <h3 class="font-bold text-lg">
+                Collaboration Project
+            </h3>
+
+            <p class="text-xs text-gray-400 mt-2">
+                A team-based project where I contributed to the design 
+                and front-end development of a user-friendly website.
+            </p>
+
+            <button class="project-btn"
+            onclick="window.open('https://ekasalsabila.github.io/kolaborasi_smt1/', '_blank')">
+                View Project
+            </button>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="portfolio-card">
+            <img src="Screenshot (17).png" 
+            alt="SMK Digital Website" 
+            class="rounded-xl mb-4 w-full h-48 object-cover border border-gray-700">
+
+            <h3 class="font-bold text-lg">
+                SMK Digital Website
+            </h3>
+
+            <p class="text-xs text-gray-400 mt-2">
+                A modern website that presents school information, 
+                programs, and digital learning activities.
+            </p>
+
+            <button class="project-btn"
+            onclick="window.open('https://ekasalsabila.github.io/web-smk-digital/', '_blank')">
+                View Project
+            </button>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="portfolio-card">
+            <img src="Screenshot (18).png" 
+            alt="Environment Website" 
+            class="rounded-xl mb-4 w-full h-48 object-cover border border-gray-700">
+
+            <h3 class="font-bold text-lg">
+                Environment Website
+            </h3>
+
+            <p class="text-xs text-gray-400 mt-2">
+                A website focused on raising awareness about environmental 
+                protection and sustainability.
+            </p>
+
+            <button class="project-btn"
+            onclick="window.open('https://ekasalsabila.github.io/environtmen/', '_blank')">
+                View Project
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Bagian 4-5 Project -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+
+        <!-- Project 4 -->
+        <div class="portfolio-card">
+            <img src="Screenshot (14).png" 
+            alt="Coffee Shop Website" 
+            class="rounded-xl mb-4 w-full h-48 object-cover border border-gray-700">
+
+            <h3 class="font-bold text-lg">
+                Coffee Shop Website
+            </h3>
+
+            <p class="text-xs text-gray-400 mt-2">
+                A visually appealing website showcasing menu products 
+                and a cozy brand experience.
+            </p>
+
+            <button class="project-btn"
+            onclick="window.open('https://ekasalsabila.github.io/tugas_4/', '_blank')">
+                View Project
+            </button>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="portfolio-card">
+            <img src="Screenshot (16).png" 
+            alt="Fashion & Apparel Website" 
+            class="rounded-xl mb-4 w-full h-48 object-cover border border-gray-700">
+
+            <h3 class="font-bold text-lg">
+                Fashion & Apparel Website
+            </h3>
+
+            <p class="text-xs text-gray-400 mt-2">
+                A stylish e-commerce website featuring clean layouts 
+                and modern product displays.
+            </p>
+
+            <button class="project-btn"
+            onclick="window.open('https://ekasalsabila.github.io/tugas_5/', '_blank')">
+                View Project
+            </button>
+        </div>
+
+    </div>
+</div>
+
+   <!-- Bagian Skill -->
+<div id="skills" class="hidden grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8 max-w-4xl mx-auto">
+    <!-- HTML 80% -->
+    <div>
+        <div class="flex justify-between items-center mb-2">
+            <span class="flex items-center gap-2">
+                <i class="fab fa-html5 text-orange-500 skill-icon-animate"></i> HTML
+            </span>
+            <span class="text-sm font-semibold">80%</span>
+        </div>
+        <div class="skill-progress"><div class="progress-fill" style="width: 80%"></div></div>
+    </div>
+    <!-- CSS 50% -->
+    <div>
+        <div class="flex justify-between items-center mb-2">
+            <span class="flex items-center gap-2">
+                <i class="fab fa-css3-alt text-blue-500 skill-icon-animate"></i> CSS
+            </span>
+            <span class="text-sm font-semibold">50%</span>
+        </div>
+        <div class="skill-progress"><div class="progress-fill" style="width: 50%"></div></div>
+    </div>
+    <!-- JavaScript 30% -->
+    <div>
+        <div class="flex justify-between items-center mb-2">
+            <span class="flex items-center gap-2">
+                <i class="fab fa-js text-yellow-400 skill-icon-animate"></i> JAVASCRIPT
+            </span>
+            <span class="text-sm font-semibold">30%</span>
+        </div>
+        <div class="skill-progress"><div class="progress-fill" style="width: 30%"></div></div>
+    </div>
+    <!-- Boostrap 70% -->
+    <div>
+        <div class="flex justify-between items-center mb-2">
+            <span class="flex items-center gap-2">
+                <i class="fab fa-bootstrap text-purple-500 skill-icon-animate"></i> BOOTSTRAP
+            </span>
+            <span class="text-sm font-semibold">70%</span>
+        </div>
+        <div class="skill-progress"><div class="progress-fill" style="width: 70%"></div></div>
+    </div>
+    <!-- Tailwind 45% -->
+    <div>
+        <div class="flex justify-between items-center mb-2">
+            <span class="flex items-center gap-2">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind" class="skill-icon-animate" style="width:20px; height:20px; display:inline-block;"> TAILWIND
+            </span>
+            <span class="text-sm font-semibold">45%</span>
+        </div>
+        <div class="skill-progress"><div class="progress-fill" style="width: 45%"></div></div>
+    </div>
+    <!-- Figma 75% -->
+    <div>
+        <div class="flex justify-between items-center mb-2">
+            <span class="flex items-center gap-2">
+                <i class="fab fa-figma text-pink-500 skill-icon-animate"></i> FIGMA
+            </span>
+            <span class="text-sm font-semibold">75%</span>
+        </div>
+        <div class="skill-progress"><div class="progress-fill" style="width: 75%"></div></div>
+    </div>
+</div>
+</section>
+
+<!-- Bagian contact -->
+<section class="py-20 px-[10%]" id="contact">
+    <h2 class="text-4xl font-bold text-center mb-12">Get in Touch</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <div class="contact-box">
+            <h3 class="text-xl font-bold mb-4">Contact Me</h3>
+            <p class="text-gray-400 mb-6">Anything you want to discuss? Send me a message!</p>
+           <form id="contactForm">
+    <input type="text" id="userName" placeholder="Your Name" class="input-field">
+    <input type="email" id="userEmail" placeholder="Your Email" class="input-field">
+    <textarea id="userMessage" placeholder="Your Message" class="input-field h-32"></textarea>
+    <button type="button" onclick="sendToWhatsApp()" class="btn-secondary py-3 px-8 rounded-xl w-full flex justify-center items-center gap-3">
+    Send Message <i class="fas fa-paper-plane"></i>
+</button>
+</form>
+        </div>
+        <!-- Bagian Kanan Contact-->
+<div class="flex flex-col gap-8">
+    <!-- Gambar-->
+    <div class="contact-box p-0 overflow-hidden relative" style="height: 300px;">
+        <img src="coding.jpeg" alt="Contact Illustration" class="w-full h-full object-cover opacity-80 hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0d1b2a] to-transparent"></div>
+    </div>
+
+    <!-- Info di Bawah Gambar -->
+   <div class="grid grid-cols-1 gap-4">
+    <a href="mailto:ekap250@satamail.my.id" style="text-decoration: none; color: inherit; display: flex;" class="items-center gap-4 bg-[#162d45] p-4 rounded-xl border border-gray-800 hover:border-[#3273a0] transition-colors cursor-pointer">
+        <i class="fas fa-envelope text-[#3273a0] text-xl"></i>
+        <span class="text-sm">ekap250@satamail.my.id</span>
+    </a>
+
+    <div class="flex items-center gap-4 bg-[#162d45] p-4 rounded-xl border border-gray-800 hover:border-[#3273a0] transition-colors">
+        <i class="fas fa-map-marker-alt text-[#3273a0] text-xl"></i>
+        <span class="text-sm">Indonesian</span>
+    </div>
+
+    <a href="https://wa.me/6285601534963" target="_blank" style="text-decoration: none; color: inherit; display: flex;" class="items-center gap-4 bg-[#162d45] p-4 rounded-xl border border-gray-800 hover:border-[#3273a0] transition-colors cursor-pointer">
+        <i class="fas fa-phone text-[#3273a0] text-xl"></i>
+        <span class="text-sm">+62-856-0153-4963</span>
+    </a>
+
+    <a href="https://github.com/ekasalsabila" target="_blank" style="text-decoration: none; color: inherit; display: flex;" class="items-center gap-4 bg-[#162d45] p-4 rounded-xl border border-gray-800 hover:border-[#3273a0] transition-colors cursor-pointer">
+        <i class="fab fa-github text-[#3273a0] text-xl"></i>
+        <span class="text-sm">github.com/ekasalsabila</span>
+    </a>
+</div>
+</section>
+
+<!--Bagian footer-->
+<footer class="site-footer">
+    <div class="footer-inner">
+
+        <div class="footer-brand">
+            <div class="footer-logo">
+                <span class="logo-box">NV</span>
+                <span class="logo-name">NOVELIA</span>
+            </div>
+            <p class="footer-tagline">Web Developer</p>
+            <p class="footer-desc">I build modern and responsive<br>websites that look great and<br>work perfectly.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <div class="footer-divider"></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portofolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Follow Us</h4>
+            <div class="footer-divider"></div>
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/noveliaaav" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@ekasalsaa_" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="https://github.com/ekasalsabila" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-copy">
+        © 2026 Novelia. All rights reserved.
+    </div>
+</footer>
+
+<!-- Recount text -->
+<div class="experience-popup" id="experiencePopup">
+    <div class="experience-card">
+
+        <button class="close-popup" id="closePopup">
+            <i class="fas fa-times"></i>
+        </button>
+
+<div class="exp-profile">
+    <img src="profil.jpeg" alt="Eka Salsabila Novelia" class="exp-profile-img">
+    <p class="exp-profile-name">Eka Salsabila Novelia</p>
+    <p class="exp-profile-role">Software Engineering Student</p>
+</div>
+
+        <h2 class="exp-title">
+            My Experience
+        </h2>
+        <div class="exp-paragraph">
+    <p>
+    In this project, I created a 3D portfolio website about myself. The website contains information about my profile, my skills, and some of the projects that I have made.<br><br>
+        
+        At the beginning, I planned the concept and designed the layout of the website. I created my first design with a certain theme, but then I was asked to change it and make a new design with a different theme. At that moment, I felt confused, a bit stressed, and tired because I had to start over again. However, I tried to stay patient and think more carefully about the new concept. I improved my ideas and redesigned the layout step by step. After revising it several times, my design was finally approved. I felt very relieved and happy because my effort paid off.<br><br>
+        
+        After finishing the design, I started building the website using HTML and CSS. Then, I continued by adding 3D effects and animations to make the website more interactive and visually interesting. During the coding process, I faced many challenges. Sometimes the code did not work as I expected, and I often found errors that were difficult to fix. There were moments when I felt confused and almost gave up because I did not understand what went wrong.<br><br>
+        
+        However, I kept trying and did not stop learning. I searched for references, watched tutorials, and practiced again and again. I fixed the errors little by little and improved the website step by step. The most memorable moment for me was when I finally solved the problems and saw the 3D effects work smoothly on my website. At that time, I felt very happy, proud, and satisfied with my work.<br><br>
+       
+        From this experience, I learned many valuable lessons. I learned to be more patient, more careful, and not give up easily when facing difficulties. This project became one of the most memorable experiences for me, and it motivated me to keep improving my skills and create better projects in the future.
+    </p>
+</div>
+ </div>
+ </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="utama.js"></script>
+</body>
+</html>
